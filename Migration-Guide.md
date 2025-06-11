@@ -42,3 +42,20 @@ Follow this steps. **If it is not sufficient, plz let me know!** 🙏
     ft = { "sql" },
 }
 ```
+
+### Mapping 
+
+It is possible you are declared **your own mapping**, to fit your finger.
+If so, you need to modify the mapping to link proper command. 
+
+- OLD ONE
+```lua
+vim.keymap.set("n", "<leader>s", 
+   ":SQLSnapSelectDB<CR>", { silent = true, desc = "Select DB from configuration" })
+```
+
+- NEW ONE
+```lua
+vim.keymap.set("n", "<leader>s", 
+   ":SQLFlickSelectDB<CR>", { silent = true, desc = "Select DB from configuration" })
+```
