@@ -60,7 +60,7 @@ vim.keymap.set("n", "<leader>s",
    ":SQLFlickSelectDB<CR>", { silent = true, desc = "Select DB from configuration" })
 ```
 
-### Rename Configuration of preview
+## Rename Configuration of preview
 
 Configuation's preview section is not sufficiently convey it's meaning of `selector preview`
 So renamed of the configuration section name.
