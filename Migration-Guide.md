@@ -59,3 +59,42 @@ vim.keymap.set("n", "<leader>s",
 vim.keymap.set("n", "<leader>s", 
    ":SQLFlickSelectDB<CR>", { silent = true, desc = "Select DB from configuration" })
 ```
+
+### Rename Configuration of preview
+
+Configuation's preview section is not sufficiently convey it's meaning of `selector preview`
+So renamed of the configuration section name.
+
+- OLD ONE
+```lua
+			require("sqlflick").setup({
+				enabled = true,
+				databases = {
+					-- Your Other Config..
+				},
+				preview = {
+					width = 60,
+					height = 15,
+					border = "rounded",
+				},
+			})
+		end,
+
+```
+
+- NEW ONE
+```lua
+			require("sqlflick").setup({
+				enabled = true,
+				databases = {
+					-- Your Other Config..
+				},
+				selector = {
+					width = 60,
+					height = 15,
+					border = "rounded",
+				},
+			})
+		end,
+
+```
