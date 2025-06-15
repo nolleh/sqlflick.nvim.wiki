@@ -1,5 +1,8 @@
 ## SQLSnap to SQLFlick
 
+### Version 
+- Since v0.1.0
+
 Historically, SqlFlick is new name. The previous name was 'SqlSnap'. I liked that name(word 'snap' is originated from snap the finger, which indicate just signal that command, query run), but
 - Some other project already there with same name
 - The word snap is confusing, because of it's domain (db, that reminds 'snapshot')
@@ -11,6 +14,7 @@ Because of this change, it would break of your experience after update, not matc
 Follow this steps. **If it is not sufficient, plz let me know!** 🙏
 
 ### Plugin Installation
+
 
 - OLD ONE
 
@@ -61,6 +65,9 @@ vim.keymap.set("n", "<leader>s",
 ```
 
 ## Rename Configuration of preview
+
+#### Version 
+- Since v0.1.3
 
 Configuation's preview section is not sufficiently convey it's meaning of `selector preview`
 So renamed of the configuration section name.
