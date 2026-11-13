@@ -14,3 +14,4 @@ Guides
 
 - [[SQL Completion]]
 - [[Migration Guide]]
+- [[Environment Connections]]
